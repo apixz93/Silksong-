@@ -1,0 +1,4 @@
+{
+  "DepDLLs": ["BouncyCastle.Cryptography.dll"],
+  "EntryDLL": "SSMP"
+}
